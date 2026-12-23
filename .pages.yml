@@ -1,0 +1,58 @@
+media:
+  - name: doctors
+    label: Doctor photos
+    input: assets/images/doctors
+    output: assets/images/doctors
+    extensions: [jpg, jpeg, png, webp]
+    maxsize: 1MB
+    rename: safe
+
+content:
+  - name: doctors
+    label: Doctors
+    type: file
+    path: data/doctors-new.json
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{fields.sequence}. {fields.name.en}"
+    fields:
+      - { name: name, label: Name, component: bilingual }
+      - { name: image, label: Photo, type: image, options: { media: doctors } }
+      - name: isActive
+        label: Show on website
+        type: boolean
+        default: true
+      - name: sequence
+        label: Position (1 = first)
+        type: number
+      - { name: speciality, label: Speciality, component: bilingual }
+      - { name: degrees, label: Degrees, component: bilingual }
+      - { name: qualifications, label: Designation and institute, component: bilingual_text }
+      - name: specializations
+        label: Specializations
+        type: object
+        fields:
+          - { name: en, label: English, type: string, list: true }
+          - { name: bn, label: বাংলা, type: string, list: true }
+      - { name: workplace, label: Workplace, component: bilingual }
+      - name: schedule
+        label: Schedule
+        type: object
+        list: true
+        fields:
+          - { name: days, label: Days, component: bilingual }
+          - { name: time, label: Time, component: bilingual }
+      - { name: fee, label: Fee, component: bilingual }
+
+components:
+  bilingual:
+    type: object
+    fields:
+      - { name: en, label: English, type: string }
+      - { name: bn, label: বাংলা, type: string }
+  bilingual_text:
+    type: object
+    fields:
+      - { name: en, label: English, type: text }
+      - { name: bn, label: বাংলা, type: text }
