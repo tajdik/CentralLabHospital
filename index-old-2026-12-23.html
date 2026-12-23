@@ -26,8 +26,8 @@
       content="Central Lab & Hospital, Diagnostic Center & Hospital Natore, blood test Natore, doctor consultation Natore, CBC test, USG Natore, pathology lab Natore, medical test Natore, নাটোর ডায়াগনস্টিক"
     />
     <meta name="author" content="Central Lab & Hospital" />
-    <meta name="robots" content="index, follow" />
-    <meta name="googlebot" content="index, follow" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="googlebot" content="noindex, follow" />
     <link rel="canonical" href="https://centrallabnatore.com/" />
 
     <!-- ═══════════════ GEO / LOCAL SEO ═══════════════ -->
@@ -2125,7 +2125,7 @@
 
       async function loadDoctors() {
         try {
-          const res = await fetch("data/doctors-new.json");
+          const res = await fetch("data/doctors.json");
           if (!res.ok) throw new Error();
           const raw = await res.json();
           // Filter active only, then sort by sequence
@@ -2231,9 +2231,9 @@
             <div class="p-5">
               <!-- Header -->
               <div class="flex items-center gap-3 mb-3">
-                <img src="${doc.image || "assets/images/doctor-placeholder.svg"}" alt="${name}"
+                <img src="${doc.image}" alt="${name}"
                   class="w-14 h-14 rounded-full object-cover border-2 border-[#DBEAFE] flex-shrink-0 bg-gray-50"
-                  onerror="this.onerror=null;this.src='assets/images/doctor-placeholder.svg'" />
+                  onerror="this.src='assets/images/doctor-placeholder.svg'" />
                 <div class="min-w-0 flex-1">
                   <h3 class="text-[15px] font-bold text-[#1D4ED8] leading-tight">${name}</h3>
                   <p class="text-gray-500 text-xs font-semibold mt-0.5 uppercase tracking-wide">${speciality}</p>
