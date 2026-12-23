@@ -4,6 +4,9 @@
       "en": "Dr. Md. Rakibul Islam (Dulal)",
       "bn": "ডাঃ মোঃ রাকিবুল ইসলাম (দুলাল)"
     },
+    "image": "assets/images/doctors/162380.jpg",
+    "isActive": true,
+    "sequence": 5,
     "speciality": {
       "en": "Neuro Medicine (Brain, Nerve, Stroke & Spine) Specialist",
       "bn": "নিউরো মেডিসিন (ব্রেইন, নার্ভ, স্ট্রোক ও স্পাইন) বিশেষজ্ঞ"
@@ -49,16 +52,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 5,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Ujjal Kumar Ghosh",
       "bn": "ডাঃ উজ্জ্বল কুমার ঘোষ"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 6,
     "speciality": {
       "en": "Medicine & Heart Disease Specialist",
       "bn": "মেডিসিন ও হৃদরোগ বিশেষজ্ঞ"
@@ -102,16 +105,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 6,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Md. Abdullah Al-Mamun",
       "bn": "ডাঃ মোঃ আব্দুল্লাহ আল-মামুন"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 1,
     "speciality": {
       "en": "Pediatrics (Newborn, Child & Adolescent) Specialist",
       "bn": "নবজাতক, শিশু ও কিশোর রোগ বিশেষজ্ঞ"
@@ -155,16 +158,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 1,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Md. Nazmul Haque",
       "bn": "ডাঃ মোঃ নাজমুল হক"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 4,
     "speciality": {
       "en": "Liver, General & Laparoscopic Surgeon",
       "bn": "লিভার, জেনারেল ও ল্যাপারোস্কপিক সার্জন"
@@ -208,16 +211,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 4,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. S. M. Mahmud Hasan",
       "bn": "ডাঃ এস. এম. মাহমুদ হাসান"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 3,
     "speciality": {
       "en": "Kidney Disease Specialist",
       "bn": "কিডনী রোগ বিশেষজ্ঞ"
@@ -259,16 +262,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 3,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Tanjina Binte Mosaddek Tajin",
       "bn": "ডাঃ তানজিনা বিনতে মোসাদ্দেক তাজিন"
     },
+    "image": "assets/images/doctors/default-female.jpg",
+    "isActive": true,
+    "sequence": 2,
     "speciality": {
       "en": "Infertility, Obstetrics & Gynecology Specialist & Surgeon",
       "bn": "বন্ধ্যাত্ব, প্রসূতি ও স্ত্রী রোগ বিশেষজ্ঞ ও সার্জন"
@@ -312,16 +315,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-female.jpg",
-    "sequence": 2,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Murad-Ud-Dowla",
       "bn": "ডাঃ মুরাদ-উদ-দৌলা"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": false,
+    "sequence": 7,
     "speciality": {
       "en": "Orthopedic Specialist & Surgeon",
       "bn": "অর্থোপেডিক বিশেষজ্ঞ ও সার্জন"
@@ -363,16 +366,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 7,
-    "isActive": false
+    }
   },
   {
     "name": {
       "en": "Dr. S. M. Foysal Haque",
       "bn": "ডাঃ এস. এম. ফয়সাল হক"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": false,
+    "sequence": 8,
     "speciality": {
       "en": "Orthopedic Specialist & Surgeon",
       "bn": "অর্থোপেডিক বিশেষজ্ঞ ও সার্জন"
@@ -414,16 +417,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 8,
-    "isActive": false
+    }
   },
   {
     "name": {
       "en": "Dr. K. M. Nazmul Islam",
       "bn": "ডাঃ কে. এম. নাজমুল ইসলাম"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 9,
     "speciality": {
       "en": "Medicine Specialist",
       "bn": "মেডিসিন বিশেষজ্ঞ"
@@ -465,16 +468,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 9,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Naima Ishrat Esha",
       "bn": "ডাঃ নাইমা ইশরাত এষা"
     },
+    "image": "assets/images/doctors/default-female.jpg",
+    "isActive": true,
+    "sequence": 10,
     "speciality": {
       "en": "Infertility, Obstetrics & Gynecology Specialist & Surgeon",
       "bn": "বন্ধ্যাত্ব, প্রসূতি ও স্ত্রী রোগ বিশেষজ্ঞ ও সার্জন"
@@ -518,16 +521,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-female.jpg",
-    "sequence": 10,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Md. Altaf Hossain (Atik)",
       "bn": "ডাঃ মোঃ আলতাফ হোসেন (আতিক)"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 11,
     "speciality": {
       "en": "Medicine & Diabetes Disease Specialist",
       "bn": "মেডিসিন ও ডায়াবেটিস রোগ বিশেষজ্ঞ"
@@ -569,16 +572,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 11,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Aminul Islam Magnet",
       "bn": "ডাঃ আমিনুল ইসলাম ম্যাগনেট"
     },
+    "image": "assets/images/doctors/photo-08.jpg",
+    "isActive": true,
+    "sequence": 12,
     "speciality": {
       "en": "Nose, Ear, Throat Disease Specialist & Surgeon",
       "bn": "নাক, কান, গলা রোগ বিশেষজ্ঞ ও সার্জন"
@@ -620,16 +623,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/photo-08.jpg",
-    "sequence": 12,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Shahidul Islam Robin",
       "bn": "ডাঃ শহিদুল ইসলাম রবিন"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 13,
     "speciality": {
       "en": "General & Laparoscopic Surgeon",
       "bn": "জেনারেল ও ল্যাপারোস্কপিক সার্জন"
@@ -671,16 +674,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 13,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Md. Imran Ahmed",
       "bn": "ডাঃ মোঃ ইমরান আহমেদ"
     },
+    "image": "assets/images/doctors/photo-05.jpg",
+    "isActive": true,
+    "sequence": 14,
     "speciality": {
       "en": "General Surgeon",
       "bn": "জেনারেল সার্জন"
@@ -722,16 +725,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/photo-05.jpg",
-    "sequence": 14,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Shafiur Rahman Shanto",
       "bn": "ডাঃ শাফিউর রহমান শান্ত"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 15,
     "speciality": {
       "en": "Skin, Sexual & Allergy Disease Specialist",
       "bn": "চর্ম, যৌন ও এ্যালার্জী রোগ বিশেষজ্ঞ"
@@ -775,16 +778,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 15,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. S. M. Farhad",
       "bn": "ডাঃ এস. এম. ফরহাদ"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 16,
     "speciality": {
       "en": "Skin, Sexual & Allergy Disease Specialist",
       "bn": "চর্ম, যৌন ও এ্যালার্জী রোগ বিশেষজ্ঞ"
@@ -828,16 +831,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 16,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Md. Abdus Salam Sheikh",
       "bn": "ডাঃ মোঃ আব্দুস সালাম শেখ"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 17,
     "speciality": {
       "en": "Skin, Sexual & Allergy Disease Specialist",
       "bn": "চর্ম, যৌন ও এ্যালার্জী রোগ বিশেষজ্ঞ"
@@ -881,16 +884,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 17,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Sushmi Binte Shahid",
       "bn": "ডাঃ সুষমি বিনতে শহীদ"
     },
+    "image": "assets/images/doctors/default-female.jpg",
+    "isActive": true,
+    "sequence": 18,
     "speciality": {
       "en": "Infertility, Obstetrics & Gynecology Disease Physician",
       "bn": "বন্ধ্যাত্ব, স্ত্রী ও প্রসূতি রোগ চিকিৎসক"
@@ -934,16 +937,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-female.jpg",
-    "sequence": 18,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Dr. Ramkrishna Karmakar",
       "bn": "ডাঃ রামকৃষ্ণ কর্মকার"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": true,
+    "sequence": 19,
     "speciality": {
       "en": "Orthopedic Specialist & Surgeon",
       "bn": "অর্থোপেডিক বিশেষজ্ঞ ও সার্জন"
@@ -1001,16 +1004,16 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 19,
-    "isActive": true
+    }
   },
   {
     "name": {
       "en": "Prof. Dr. Mohammad Alamgir Mandal",
       "bn": "প্রফেসর ডাঃ মোহাম্মদ আলমগীর মন্ডল"
     },
+    "image": "assets/images/doctors/default-male.jpg",
+    "isActive": false,
+    "sequence": 20,
     "speciality": {
       "en": "Physical Medicine Specialist",
       "bn": "ফিজিক্যাল মেডিসিন বিশেষজ্ঞ"
@@ -1052,9 +1055,6 @@
     "fee": {
       "en": "Call for Fee",
       "bn": "ফি জানতে কল করুন"
-    },
-    "image": "assets/images/doctors/default-male.jpg",
-    "sequence": 20,
-    "isActive": false
+    }
   }
 ]
