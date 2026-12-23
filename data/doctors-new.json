@@ -892,7 +892,7 @@
       "en": "Dr. Sushmi Binte Shahid",
       "bn": "ডাঃ সুষমি বিনতে শহীদ"
     },
-    "image": "assets/images/doctors/default-female.jpg",
+    "image": "assets/images/doctors/162425.jpg",
     "isActive": true,
     "sequence": 18,
     "speciality": {
@@ -900,8 +900,8 @@
       "bn": "বন্ধ্যাত্ব, স্ত্রী ও প্রসূতি রোগ চিকিৎসক"
     },
     "degrees": {
-      "en": "MBBS (Raj), DGO, MCPS, CCD (Birdem), PGT (Gynecology & Obstetrics), DMU (Ultra), TVS & Anomaly Scan (Ultra)",
-      "bn": "এমবিবিএস (রাজ), ডিজিও, এমসিপিএস, সিসিডি (বারডেম), পিজিটি (গাইনী এন্ড অবস্), ডিএমইউ (আল্ট্রা), টিভিএস এন্ড অ্যানোমালি স্ক্যান (আল্ট্রা)"
+      "en": "MBBS (Raj), MCGP, CCD (BIRDEM), PGT (Gynecology & Obstetrics), DMU (Ultra) TVS & Anomaly Scan (Ultra)",
+      "bn": "এমবিবিএস (রাজ), এমসিজিপি, সিসিডি (বারডেম), পিজিটি (গাইনী এন্ড অবস্), ডিএমইউ (আল্ট্রা), টিভিএস এন্ড অ্যানোমালি স্ক্যান (আল্ট্রা)"
     },
     "qualifications": {
       "en": "General Physician & Consultant Sonologist.",
