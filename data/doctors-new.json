@@ -200,8 +200,8 @@
     "schedule": [
       {
         "days": {
-          "en": "Every Thursday",
-          "bn": "প্রতি বৃহস্পতিবার"
+          "en": "Every Thursday & Friday",
+          "bn": "প্রতি বৃহস্পতিবার ও শুক্রবার"
         },
         "time": {
           "en": "Call for Time",
