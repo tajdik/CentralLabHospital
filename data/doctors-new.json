@@ -59,16 +59,16 @@
       "en": "Dr. Ujjal Kumar Ghosh",
       "bn": "ডাঃ উজ্জ্বল কুমার ঘোষ"
     },
-    "image": "assets/images/doctors/default-male.jpg",
+    "image": "assets/images/doctors/162381.jpg",
     "isActive": true,
     "sequence": 6,
     "speciality": {
       "en": "Medicine & Heart Disease Specialist",
-      "bn": "মেডিসিন ও হৃদরোগ বিশেষজ্ঞ"
+      "bn": "মেডিসিন, ডায়াবেটিস ও হৃদরোগ চিকিৎসক"
     },
     "degrees": {
-      "en": "MBBS, BCS (Health), MD (Cardiology)",
-      "bn": "এমবিবিএস, বিসিএস (স্বাস্থ্য), এমডি (কার্ডিওলজি)"
+      "en": "MBBS, BCS (Health), CCD (BIRDEM), C-Card (Cardiology), FCPS ( Medicine)",
+      "bn": "এমবিবিএস, বিসিএস (স্বাস্থ্য), সিসিডি (বারডেম), সি-কার্ড (কার্ডিওলজি), এফসিপিএস (মেডিসিন)"
     },
     "qualifications": {
       "en": "Consultant (Medicine & Cardiology), 250 Bedded General Hospital, Natore.",
@@ -83,7 +83,8 @@
       "bn": [
         "হৃদরোগ",
         "মেডিসিন",
-        "কার্ডিওলজি"
+        "কার্ডিওলজি",
+        "ডায়াবেটিস"
       ]
     },
     "workplace": {
