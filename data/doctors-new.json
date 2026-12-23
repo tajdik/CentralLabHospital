@@ -113,7 +113,7 @@
       "en": "Dr. Md. Abdullah Al-Mamun",
       "bn": "ডাঃ মোঃ আব্দুল্লাহ আল-মামুন"
     },
-    "image": "assets/images/doctors/162393.jpg",
+    "image": "assets/images/doctors/162437.jpg",
     "isActive": true,
     "sequence": 1,
     "speciality": {
@@ -147,8 +147,8 @@
     "schedule": [
       {
         "days": {
-          "en": "Every Day",
-          "bn": "প্রতিদিন"
+          "en": "Every Day (Wednesday Off)",
+          "bn": "প্রতিদিন (বুধবাদ বাদে)"
         },
         "time": {
           "en": "Call for Time",
