@@ -320,6 +320,59 @@
   },
   {
     "name": {
+      "en": "Dr. Akhi Afrin",
+      "bn": "ডাঃ আঁখি আফরিন"
+    },
+    "image": "assets/images/doctors/default-female.jpg",
+    "isActive": true,
+    "sequence": 21,
+    "speciality": {
+      "en": "Infertility, Obstetrics & Gynecology Specialist & Surgeon",
+      "bn": "বন্ধ্যাত্ব, প্রসূতি ও স্ত্রী রোগ বিশেষজ্ঞ ও সার্জন"
+    },
+    "degrees": {
+      "en": "MBBS (Dhaka), BCS (Health), MS (Gynecology & Obstetrics)",
+      "bn": "এমবিবিএস (ঢাকা), বিসিএস (স্বাস্থ্য), এমএস (গাইনী এন্ড অবস্)"
+    },
+    "qualifications": {
+      "en": "Rajshahi Medical College & Hospital, Rajshahi.",
+      "bn": "মেডিকেল কলেজ ও হাসপাতাল, রাজশাহী।"
+    },
+    "specializations": {
+      "en": [
+        "Infertility Treatment",
+        "Obstetrics Care",
+        "Gynecology Surgery"
+      ],
+      "bn": [
+        "বন্ধ্যাত্ব চিকিৎসা",
+        "প্রসূতি যত্ন",
+        "গাইনী সার্জারি"
+      ]
+    },
+    "workplace": {
+      "en": "Central Lab & Hospital, Natore.",
+      "bn": "সেন্ট্রাল ল্যাব এন্ড হাসপাতাল, নাটোর।"
+    },
+    "schedule": [
+      {
+        "days": {
+          "en": "Every Friday",
+          "bn": "প্রতি শুক্রবার"
+        },
+        "time": {
+          "en": "Call for Time",
+          "bn": "সময় জানতে কল করুন"
+        }
+      }
+    ],
+    "fee": {
+      "en": "Call for Fee",
+      "bn": "ফি জানতে কল করুন"
+    }
+  },
+  {
+    "name": {
       "en": "Dr. Murad-Ud-Dowla",
       "bn": "ডাঃ মুরাদ-উদ-দৌলা"
     },
